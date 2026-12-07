@@ -174,6 +174,42 @@ textarea { min-height: 6rem; resize: vertical; }
 
 .spaced { margin-top: 0.8rem; }
 
+.overview .banner {
+  margin-bottom: 1.15rem;
+  padding: 0.55rem 0.8rem;
+  background: #fff;
+}
+
+.overview .lead { max-width: 36rem; }
+
+.overview .grid { align-items: stretch; gap: 0.9rem; margin-top: 1.15rem; }
+
+.overview .card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.05rem 1.1rem 1rem;
+}
+
+.overview .card h2 { font-weight: 640; }
+
+.overview .card > p:not(.links) { flex: 1; }
+
+.overview .links { gap: 0.45rem; margin-top: 0.95rem; }
+
+.overview .links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fafaf9;
+  color: var(--ink);
+  font-size: 0.86rem;
+  text-decoration: none;
+}
+
+.overview .links a:hover { background: #f3f1ee; }
+
 .login-body {
   min-height: 100vh;
   display: grid;

@@ -12,17 +12,19 @@
     <div class="workspace">
       <header id="admin-top"></header>
       <main class="work">
-        <p class="banner">静态原型。下面的内容不会提交，也不会写入账号。</p>
+        <p class="banner" id="status">正在确认身份。</p>
         <h1>个人资料</h1>
-        <p class="lead">以后只保存本人的显示名和简介。现在没有数据库。</p>
+        <p class="lead">只保存本人的昵称、简介和头像地址。</p>
         <form class="card form-card spaced">
-          <label>显示名<input type="text" name="name" autocomplete="name"></label>
-          <label>简介<textarea name="bio"></textarea></label>
-          <button type="button" class="primary">保存</button>
+          <label>昵称<input id="nickname" type="text" name="nickname" autocomplete="nickname"></label>
+          <label>简介<textarea id="bio" name="bio"></textarea></label>
+          <label>头像地址<input id="avatar" type="url" name="avatar" placeholder="https://"></label>
+          <button type="button" class="primary" id="save-profile">保存</button>
         </form>
       </main>
     </div>
   </div>
   <script src="admin.js"></script>
+  <script type="module" src="boot.js"></script>
 </body>
 </html>

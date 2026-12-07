@@ -12,17 +12,20 @@
     <div class="workspace">
       <header id="admin-top"></header>
       <main class="work">
-        <p class="banner">还没有实验。表单不会保存，也不会出现在公开页。</p>
+        <p class="banner" id="status">正在确认身份。</p>
         <h1>技术实验</h1>
-        <p class="lead">用来记还没做成完整产品的小实践。</p>
-        <form class="card form-card spaced">
+        <p class="lead">草稿只有管理员能看见。勾选发布后，公开页才会读到。</p>
+        <form id="record-form" class="card form-card spaced">
           <label>标题<input type="text" name="title"></label>
           <label>说明<textarea name="note"></textarea></label>
-          <button type="button" class="primary">保存</button>
+          <label>发布<input type="checkbox" name="published"></label>
+          <button type="button" class="primary" id="save-record">保存</button>
         </form>
+        <div id="record-list"></div>
       </main>
     </div>
   </div>
   <script src="admin.js"></script>
+  <script type="module" src="boot.js"></script>
 </body>
 </html>

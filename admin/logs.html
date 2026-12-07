@@ -12,22 +12,25 @@
     <div class="workspace">
       <header id="admin-top"></header>
       <main class="work">
-        <p class="banner">还没有日志。表单只展示以后一条记录要填的字段，不会保存。</p>
+        <p class="banner" id="status">正在确认身份。</p>
         <h1>开发日志</h1>
-        <p class="lead">公开页仍是原来的空状态。这里不编造记录。</p>
-        <form class="card form-card spaced">
+        <p class="lead">草稿只有管理员能看见。勾选发布后，公开页才会读到。</p>
+        <form id="record-form" class="card form-card spaced">
           <label>标题<input type="text" name="title"></label>
-          <label>日期<input type="date" name="date"></label>
+          <label>日期<input type="date" name="log_date"></label>
           <label>所属项目<input type="text" name="project"></label>
           <label>遇到的问题<textarea name="problem"></textarea></label>
           <label>解决思路<textarea name="approach"></textarea></label>
-          <label>AI 协作<textarea name="ai"></textarea></label>
+          <label>AI 协作<textarea name="ai_note"></textarea></label>
           <label>最终结果<textarea name="result"></textarea></label>
-          <button type="button" class="primary">保存</button>
+          <label>发布<input type="checkbox" name="published"></label>
+          <button type="button" class="primary" id="save-record">保存</button>
         </form>
+        <div id="record-list"></div>
       </main>
     </div>
   </div>
   <script src="admin.js"></script>
+  <script type="module" src="boot.js"></script>
 </body>
 </html>

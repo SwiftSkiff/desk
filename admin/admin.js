@@ -24,7 +24,8 @@
     top.className = "top";
     top.innerHTML =
       '<button type="button" class="menu" id="admin-menu">菜单</button>' +
-      '<span class="who">未登录 · 静态原型</span>';
+      '<span class="who" id="who">正在确认身份</span>' +
+      '<button type="button" class="ghost" id="sign-out">退出</button>';
     var button = document.getElementById("admin-menu");
     if (button) {
       button.addEventListener("click", function () {

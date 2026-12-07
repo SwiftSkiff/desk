@@ -11,16 +11,20 @@
     <section class="login-card">
       <p class="brand">XIAOZHOU · ADMIN</p>
       <h1>登录</h1>
-      <p class="lead">个人管理端的静态原型。还没有接入账号，这里不会保存邮箱或密码。</p>
-      <form>
-        <label>邮箱<input type="email" name="email" autocomplete="username" placeholder="name@example.com"></label>
-        <label>密码<input type="password" name="password" autocomplete="current-password"></label>
-        <button type="button" class="primary">登录</button>
+      <p class="lead">使用已有邮箱登录。没有管理权限的账号进不了后面的页面。</p>
+      <p id="status" class="lead" role="status"></p>
+      <form id="login-form">
+        <label>邮箱<input id="email" type="email" name="email" autocomplete="username" placeholder="name@example.com" required></label>
+        <label>密码<input id="password" type="password" name="password" autocomplete="current-password" required></label>
+        <button type="submit" class="primary">登录</button>
       </form>
-      <p class="recover"><a href="#recover">找回密码</a></p>
-      <p id="recover" class="lead">找回密码尚未接入。这个按钮不会发送邮件，也不会写入任何账号。</p>
-      <p class="links"><a href="dashboard.html">查看管理端页面原型</a></p>
+      <p class="recover"><a id="recover" href="#recover">找回密码</a></p>
+      <div id="recovery" hidden>
+        <label>新密码<input id="new-password" type="password" autocomplete="new-password"></label>
+        <button type="button" class="primary" id="save-new">保存新密码</button>
+      </div>
     </section>
   </main>
+  <script type="module" src="login.js"></script>
 </body>
 </html>

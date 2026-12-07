@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>长编号转文本 · XIAOZHOU · DEV</title>
+  <meta name="description" content="在写入 Excel 或 WPS 之前，把长编号固定成文本。">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="projects">
+  <div id="site-header"></div>
+  <main>
+    <header class="detail-hero">
+      <a class="back" href="../projects.html">项目作品</a>
+      <p class="meta"><span>效率工具</span><span>已上线</span></p>
+      <h1>长编号转文本</h1>
+      <p class="lead">解决 Excel 和 WPS 处理长编号时出现科学计数法和精度丢失的问题。</p>
+    </header>
+    <figure class="cover">
+      <img src="../img/long-number.jpg" alt="长编号转文本的线上界面，左侧粘贴原文，右侧是处理结果" width="1280" height="800">
+    </figure>
+    <ol class="sections">
+      <li>
+        <h2>项目介绍</h2>
+        <p>身份证号和多于 10 位的编号，在写进表格之前被固定成文本，避免末尾变成 0，或显示成科学计数法。</p>
+      </li>
+      <li>
+        <h2>灵感来源</h2>
+        <p>位数一旦被当成数字，就已经丢了。单元格事后改成「文本」也恢复不了。</p>
+      </li>
+      <li>
+        <h2>需求分析</h2>
+        <p>粘贴原文后，长编号前自动加上英文单引号，可以整表复制进 Excel 或 WPS。下载的 xlsx 里，这些编号直接存成文本。已有的 xlsx、xls、csv 可以上传：还能保住的长编号改成文本，时长和分数这类普通数字保持不动。文件里如果已经是科学计数法，或者末尾已经是 0，原始位数找不回来。</p>
+      </li>
+      <li>
+        <h2>产品设计</h2>
+        <p>上面粘贴原始数据和处理结果，下面上传已有表格。复制、下载 xlsx 和 csv 放在结果旁边。数据处理只在浏览器里完成，不会上传。</p>
+      </li>
+      <li>
+        <h2>AI 协作</h2>
+        <p class="pending">这一段的过程记录还没写。补上时只记当时怎么提需求、AI 建议了什么、自己留下了什么。</p>
+      </li>
+      <li>
+        <h2>开发实践</h2>
+        <p class="pending">技术实现、遇到的问题和后来的修改，还没有整理成记录。不在这里补写没有留下的过程。</p>
+      </li>
+      <li>
+        <h2>最终成果</h2>
+        <p>页面已经上线。可以用示例数据看一遍，也可以处理自己的表。</p>
+      </li>
+    </ol>
+    <p class="actions">
+      <a class="go" href="https://xiaozhoukuaipao.github.io/long-number-text/">在线体验</a>
+      <a href="https://github.com/xiaozhoukuaipao/long-number-text">GitHub</a>
+    </p>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../site.js"></script>
+</body>
+</html>

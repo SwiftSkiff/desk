@@ -18,6 +18,7 @@ if (error) {
   note.textContent = missing ? "已发布内容还没有接到数据库。下面仍是原来的说明。" : "已发布内容暂时没有读到。下面仍是原来的说明。";
   slot.before(note);
 } else if (data.length) {
+  document.querySelector("main > .empty")?.remove();
   data.forEach((row) => {
     const article = document.createElement("article");
     article.className = "empty";

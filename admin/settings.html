@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>账号设置 · 小舟快跑管理端</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body data-page="settings">
+  <div class="shell">
+    <aside id="admin-side"></aside>
+    <div class="workspace">
+      <header id="admin-top"></header>
+      <main class="work">
+        <p class="banner">静态原型。不能修改密码，页面里也没有预置密码。</p>
+        <h1>账号设置</h1>
+        <p class="lead">以后用邮箱密码登录。这一版不连接账号服务，也没有注册入口。</p>
+        <form class="card form-card spaced">
+          <label>新密码<input type="password" name="next" autocomplete="new-password"></label>
+          <label>再输入一次<input type="password" name="again" autocomplete="new-password"></label>
+          <button type="button" class="primary">保存</button>
+          <p class="lead">保存按钮现在不会提交。</p>
+        </form>
+      </main>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

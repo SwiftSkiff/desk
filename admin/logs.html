@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>开发日志 · 小舟快跑管理端</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body data-page="logs">
+  <div class="shell">
+    <aside id="admin-side"></aside>
+    <div class="workspace">
+      <header id="admin-top"></header>
+      <main class="work">
+        <p class="banner">还没有日志。表单只展示以后一条记录要填的字段，不会保存。</p>
+        <h1>开发日志</h1>
+        <p class="lead">公开页仍是原来的空状态。这里不编造记录。</p>
+        <form class="card form-card spaced">
+          <label>标题<input type="text" name="title"></label>
+          <label>日期<input type="date" name="date"></label>
+          <label>所属项目<input type="text" name="project"></label>
+          <label>遇到的问题<textarea name="problem"></textarea></label>
+          <label>解决思路<textarea name="approach"></textarea></label>
+          <label>AI 协作<textarea name="ai"></textarea></label>
+          <label>最终结果<textarea name="result"></textarea></label>
+          <button type="button" class="primary">保存</button>
+        </form>
+      </main>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

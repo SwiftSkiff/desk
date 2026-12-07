@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术实验 · 小舟快跑管理端</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body data-page="experiments">
+  <div class="shell">
+    <aside id="admin-side"></aside>
+    <div class="workspace">
+      <header id="admin-top"></header>
+      <main class="work">
+        <p class="banner">还没有实验。表单不会保存，也不会出现在公开页。</p>
+        <h1>技术实验</h1>
+        <p class="lead">用来记还没做成完整产品的小实践。</p>
+        <form class="card form-card spaced">
+          <label>标题<input type="text" name="title"></label>
+          <label>说明<textarea name="note"></textarea></label>
+          <button type="button" class="primary">保存</button>
+        </form>
+      </main>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

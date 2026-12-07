@@ -172,6 +172,20 @@ textarea { min-height: 6rem; resize: vertical; }
 
 .form-card { max-width: 28rem; }
 
+body[data-page="profile"] .work,
+body[data-page="logs"] .work,
+body[data-page="experiments"] .work,
+body[data-page="settings"] .work {
+  width: min(36rem, calc(100% - 2.4rem));
+}
+
+body[data-page="profile"] .form-card,
+body[data-page="logs"] .form-card,
+body[data-page="experiments"] .form-card,
+body[data-page="settings"] .form-card {
+  max-width: none;
+}
+
 .spaced { margin-top: 0.8rem; }
 
 .overview .banner {

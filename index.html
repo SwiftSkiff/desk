@@ -3,71 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>开发台</title>
-  <meta name="description" content="计算机专业的个人开发台。四件和 AI 一起做成的页面：复习笔记、照片调色、长编号转文本、志愿时长。">
+  <title>小舟快跑 · 个人 AI 共创开发台</title>
+  <meta name="description" content="一个计算机专业学生的 AI 共创开发记录。把想法变成已经上线的产品。">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <p class="mark">开发台</p>
-    <h1>想到的，做成能打开的页面</h1>
-    <p class="lede">计算机专业的练习。想法自己出，和 AI 一起写成页面，放到 GitHub 上，打开就能用。</p>
-    <ol class="path">
-      <li><span>01</span>想法</li>
-      <li><span>02</span>一起实现</li>
-      <li><span>03</span>页面落地</li>
-    </ol>
+  <header class="bar">
+    <a class="brand" href="#top">XIAOZHOU · DEV</a>
+    <nav aria-label="页内">
+      <a href="#top">首页</a>
+      <a href="#projects">项目作品</a>
+      <a href="#journey">开发历程</a>
+      <a href="#about">关于我</a>
+    </nav>
   </header>
 
-  <main>
-    <article class="work">
-      <p class="column">学习</p>
-      <h2>复习笔记</h2>
-      <p class="idea"><span>想法</span>一门课不要散在课件和卷子里，按自己的复习顺序收成能翻的笔记。</p>
-      <p class="land"><span>落地</span>首页是一叠牌。展开后 Spark、计算机组成原理、计算机网络各一张，章节里有要记住的、短代码、易错和自测。</p>
-      <p class="links">
-        <a href="https://xiaozhoukuaipao.github.io/study-notes/">打开页面</a>
-        <a href="https://github.com/xiaozhoukuaipao/study-notes">代码</a>
-      </p>
-    </article>
+  <main id="top">
+    <section class="hero">
+      <p class="kicker">我的 AI 共创开发记录</p>
+      <h1>把想法，变成现实。</h1>
+      <p class="sub">一个计算机专业学生的 AI 共创开发记录。</p>
+      <p class="intro">从发现问题、提出想法，到与 AI 协作开发，再到产品上线。记录每一个想法真正落地的过程。</p>
+      <ul class="facts">
+        <li>4 个已上线项目</li>
+        <li>GitHub 开源记录</li>
+        <li>持续更新中</li>
+      </ul>
+    </section>
 
-    <article class="work">
-      <p class="column">影像</p>
-      <h2>智能照片调色</h2>
-      <p class="idea"><span>想法</span>换天气、胶片或电影感，但不重画照片里的人和景物。</p>
-      <p class="land"><span>落地</span>把照片拖进页面，按这张图的曝光和冷暖套场景。肤色、天空、绿植可以分开再调，拖动分割线对比原图，然后下载。</p>
-      <p class="links">
-        <a href="https://xiaozhoukuaipao.github.io/photo-grade/">打开页面</a>
-        <a href="https://github.com/xiaozhoukuaipao/photo-grade">代码</a>
-      </p>
-    </article>
+    <section id="projects" class="block">
+      <div class="block-head">
+        <p class="en">Projects</p>
+        <h2>我的项目</h2>
+        <p>每一个项目，都源于一个真实的想法。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <a class="shot" href="https://xiaozhoukuaipao.github.io/photo-grade/">
+            <img src="img/photo-grade.jpg" alt="智能照片调色的线上界面，左侧是照片区，右侧是场景预设" width="1280" height="800">
+          </a>
+          <div class="card-body">
+            <p class="cat">AI 创意工具</p>
+            <h3><a href="https://xiaozhoukuaipao.github.io/photo-grade/">智能照片调色</a></h3>
+            <p>通过场景预设、曝光和色彩调整，让普通照片快速获得理想的视觉效果。</p>
+            <p class="actions">
+              <a class="go" href="https://xiaozhoukuaipao.github.io/photo-grade/">查看项目</a>
+              <a href="https://github.com/xiaozhoukuaipao/photo-grade">GitHub</a>
+            </p>
+          </div>
+        </article>
 
-    <article class="work">
-      <p class="column">表格</p>
-      <h2>长编号转文本</h2>
-      <p class="idea"><span>想法</span>身份证和长编号贴进 Excel 或 WPS，末尾会变成 0。事后改成「文本」也找不回丢掉的位数。</p>
-      <p class="land"><span>落地</span>粘贴原文或上传已有表格。多于 10 位的编号在写入前固定成文本，再复制进表格或下载 xlsx。处理只在浏览器里完成。</p>
-      <p class="links">
-        <a href="https://xiaozhoukuaipao.github.io/long-number-text/">打开页面</a>
-        <a href="https://github.com/xiaozhoukuaipao/long-number-text">代码</a>
-      </p>
-    </article>
+        <article class="card">
+          <a class="shot" href="https://xiaozhoukuaipao.github.io/study-notes/">
+            <img src="img/study-notes.jpg" alt="复习笔记首页，一叠未展开的课程牌" width="1280" height="800">
+          </a>
+          <div class="card-body">
+            <p class="cat">学习工具</p>
+            <h3><a href="https://xiaozhoukuaipao.github.io/study-notes/">复习笔记</a></h3>
+            <p>将课程知识整理成结构化笔记，帮助学习和考试复习。</p>
+            <p class="actions">
+              <a class="go" href="https://xiaozhoukuaipao.github.io/study-notes/">查看项目</a>
+              <a href="https://github.com/xiaozhoukuaipao/study-notes">GitHub</a>
+            </p>
+          </div>
+        </article>
 
-    <article class="work">
-      <p class="column">志愿</p>
-      <h2>志愿时长</h2>
-      <p class="idea"><span>想法</span>志愿汇里的记录要能审一遍、补上日期，再按学年把时长加总。</p>
-      <p class="land"><span>落地</span>导入表格后逐行审核，批量补日期和事由。人数按志愿者编号去重，时长逐条相加，再导出导入表和担保书。</p>
-      <p class="links">
-        <a href="https://xiaozhoukuaipao.github.io/volunteer-hours/#review">打开页面</a>
-        <a href="https://github.com/xiaozhoukuaipao/volunteer-hours">代码</a>
+        <article class="card">
+          <a class="shot" href="https://xiaozhoukuaipao.github.io/long-number-text/">
+            <img src="img/long-number.jpg" alt="长编号转文本的线上界面，可以粘贴数据并下载表格" width="1280" height="800">
+          </a>
+          <div class="card-body">
+            <p class="cat">效率工具</p>
+            <h3><a href="https://xiaozhoukuaipao.github.io/long-number-text/">长编号转文本</a></h3>
+            <p>解决 Excel 和 WPS 处理长编号时出现科学计数法和精度丢失的问题。</p>
+            <p class="actions">
+              <a class="go" href="https://xiaozhoukuaipao.github.io/long-number-text/">查看项目</a>
+              <a href="https://github.com/xiaozhoukuaipao/long-number-text">GitHub</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="shot" href="https://xiaozhoukuaipao.github.io/volunteer-hours/#review">
+            <img src="img/volunteer.jpg" alt="志愿时长的导入审核页，包含表格导入和时长汇总" width="1280" height="800">
+          </a>
+          <div class="card-body">
+            <p class="cat">实际应用</p>
+            <h3><a href="https://xiaozhoukuaipao.github.io/volunteer-hours/#review">志愿时长管理</a></h3>
+            <p>实现志愿数据导入、记录审核、时长统计和表格导出。</p>
+            <p class="actions">
+              <a class="go" href="https://xiaozhoukuaipao.github.io/volunteer-hours/#review">查看项目</a>
+              <a href="https://github.com/xiaozhoukuaipao/volunteer-hours">GitHub</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" class="block">
+      <div class="block-head">
+        <p class="en">Journey</p>
+        <h2>从想法到实现</h2>
+        <p>需求、取舍和是否上线由自己决定。AI 用来讨论方案，并辅助把页面写出来。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span>01</span>
+          <div>
+            <h3>发现问题</h3>
+            <p>从学习、生活和实际需求中寻找想法。</p>
+          </div>
+        </li>
+        <li>
+          <span>02</span>
+          <div>
+            <h3>设计方案</h3>
+            <p>与 AI 讨论需求、功能和技术实现。哪些做、哪些不做，自己来判断。</p>
+          </div>
+        </li>
+        <li>
+          <span>03</span>
+          <div>
+            <h3>开发实践</h3>
+            <p>通过 AI 辅助编程，不断测试和优化。</p>
+          </div>
+        </li>
+        <li>
+          <span>04</span>
+          <div>
+            <h3>产品落地</h3>
+            <p>部署到 GitHub Pages，让想法成为真正可以使用的产品。</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="about" class="block about">
+      <div class="block-head">
+        <p class="en">About</p>
+        <h2>关于这个开发空间</h2>
+      </div>
+      <p>这里记录的是一个计算机专业学生的实践过程。</p>
+      <p>不局限于学习编程知识，更希望把所学的技术应用到真实问题中。</p>
+      <p>借助 AI 降低开发门槛，把自己的想法一步步变成可以使用的产品。</p>
+      <p class="actions">
+        <a class="go" href="https://github.com/xiaozhoukuaipao">GitHub 主页</a>
       </p>
-    </article>
+    </section>
   </main>
-
-  <footer>
-    <p>四个栏目都是独立仓库，从这里进去。</p>
-    <a href="https://github.com/xiaozhoukuaipao">xiaozhoukuaipao</a>
-  </footer>
 </body>
 </html>

@@ -25,7 +25,7 @@
     footer.innerHTML =
       '<footer class="foot">' +
       "<p>个人 AI 共创开发空间</p>" +
-      '<a href="https://github.com/xiaozhoukuaipao">GitHub</a>' +
+      '<a href="https://github.com/swiftskiff">GitHub</a>' +
       "</footer>";
   }
 })();
